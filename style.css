@@ -362,14 +362,15 @@ span{
 }
 @keyframes words{
     0%,
-    20%{
+    /* 20%{
         content: "Frontend Designer";
     }
     21%,
     40%{
         content: "Web Designer";
-    }
+    } */
     
+
     41%,
     60%{
         content: "Software Developer";
@@ -411,6 +412,7 @@ span{
 .eduction{
     padding: 100px 15px;
     background:  var(--second-bg-color);
+    /* background-color: #080808; */
 }
 .eduction h2{
  margin-bottom: 5rem;
@@ -826,3 +828,59 @@ flex-wrap:wrap;
     }
 }
 
+.footer {
+    background: linear-gradient(180deg, #020617, #020617);
+    color: #ffffff;
+    padding: 55px 20px 30px;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.footer-name {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.footer-role {
+    font-size: 15px;
+    color: #94a3b8;
+    margin-bottom: 25px;
+}
+
+.footer-icons {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    margin-bottom: 25px;
+}
+
+.footer-icons a {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid #22d3ee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #22d3ee;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+.footer-icons a:hover {
+    background: #22d3ee;
+    color: #020617;
+    box-shadow: 0 0 15px #22d3ee;
+    transform: translateY(-3px);
+}
+
+.footer-copy {
+    font-size: 12px;
+    color: #94a3b8;
+}
