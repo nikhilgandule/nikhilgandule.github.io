@@ -360,7 +360,18 @@ span{
         border-left:2px solid var(--main-color);
     }
 }
+
+.text-animation span::before{
+    content: "Software Developer";
+    color: var(--main-color);
+    animation: words 20s infinite;
+}
 @keyframes words{
+    0%, 100%{
+        content: "Software Developer";
+    }
+}
+/* @keyframes words{
     0%,
     /* 20%{
         content: "Frontend Designer";
@@ -368,16 +379,15 @@ span{
     21%,
     40%{
         content: "Web Designer";
-    } */
-    
-
-    41%,
+    } 
+        41%,
     60%{
         content: "Software Developer";
     }
     
-   
-}
+} */
+
+
 @keyframes typing{
    10%,
    15%,
